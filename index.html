@@ -715,7 +715,7 @@ function DashHeader({user,onLogout,unreadNotif}){
 // ── REFERRAL LINK INLINE (used on Home tab) ────────────────────────────────
 function RefLinkInline({user}){
   const [copied,setCopied]=useState(false);
-  const BASE='https://reho.netlify.app';
+  const BASE='https://kunmilewa1-star.github.io/rehovtu';
   const link=`${BASE}/?ref=${user?.code}`;
   const copy=()=>{
     navigator.clipboard?.writeText(link).then(()=>{setCopied(true);setTimeout(()=>setCopied(false),2500);});
@@ -1735,7 +1735,7 @@ function AccountTab({user,users,saveUsers}){
 
 function MyLinkTab({user}){
   const [copied,setCopied]=useState(false);
-  const link=`https://reho.netlify.app/?ref=${user?.code}`;
+  const link=`https://kunmilewa1-star.github.io/rehovtu/?ref=${user?.code}`;
   const copy=()=>{navigator.clipboard?.writeText(link).then(()=>{setCopied(true);setTimeout(()=>setCopied(false),2000);});};
   return(
     <div style={{display:'flex',flexDirection:'column',gap:12}}>
